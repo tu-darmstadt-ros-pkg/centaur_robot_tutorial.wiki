@@ -12,7 +12,7 @@ Goal poses can be published to the ```/move_base/simple_goal``` topic. This can 
 
 Autonomous exploration can be triggered by publishing to the appropriate topic. The below command can be published to do so:
 ```
- rostopic pub /move_base/explore hector_move_base_msgs/MoveBaseActionExplore "header:
+rostopic pub /move_base/explore hector_move_base_msgs/MoveBaseActionExplore "header:
   seq: 0
   stamp:
     secs: 0
