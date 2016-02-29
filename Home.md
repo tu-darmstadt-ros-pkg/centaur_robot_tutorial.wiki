@@ -1,6 +1,6 @@
 Welcome to the centaur_robot_tutorial wiki!
 
-# Starting simualation
+# Starting simulation
 
 [Starting Simulation](starting_simulation)
 
