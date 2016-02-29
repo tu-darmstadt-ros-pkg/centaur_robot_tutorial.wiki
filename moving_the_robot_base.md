@@ -6,4 +6,23 @@ The robot can be moved directly by publishing to the following topics:
 
 # Motion to goal poses
 
-* Goal poses can be published to the ```/move_base/simple_goal``` topic. This can be easily done by providing a NavGoal, provided rviz has been started as described in [Starting Simulation](starting_simulation).
+Goal poses can be published to the ```/move_base/simple_goal``` topic. This can be easily done by providing a NavGoal, provided rviz has been started as described in [Starting Simulation](starting_simulation).
+
+# Triggering autonomous exploration
+
+Autonomous exploration can be triggered by publishing to the appropriate topic. The below command can be published to do so:
+```
+ rostopic pub /move_base/explore hectove_base_msgs/MoveBaseActionExplore "header:
+  seq: 0
+  stamp:
+    secs: 0
+    nsecs: 0
+  frame_id: ''
+goal_id:
+  stamp:
+    secs: 0
+    nsecs: 1
+  id: 'test'
+goal:
+  speed: 0.2" 
+```
