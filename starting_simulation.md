@@ -1,4 +1,4 @@
-There are multiple launch files in the (centaur_demo_gazebo_scenarios)[https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/tree/master/centaur_demo_gazebo_scenarios] package.
+There are multiple launch files in the [centaur_demo_gazebo_scenarios](https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/tree/master/centaur_demo_gazebo_scenarios) package.
 
 # Starting the robot sim
 
@@ -13,7 +13,7 @@ roslaunch hector_nist_arena_worlds thailand_robot_championship_2012_default.laun
 
 # Starting visualization
 
-A default rviz config is provided in the  (centaur_demo_ui)[https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/tree/master/centaur_demo_ui] package. You can launch it using
+A default rviz config is provided in the  [centaur_demo_ui](https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/tree/master/centaur_demo_ui) package. You can launch it using
 ```
-
+roslaunch centaur_demo_ui rviz_default.launch
 ```
