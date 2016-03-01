@@ -24,4 +24,9 @@ The interpreter should show up. Type ```help``` to see a basic overview of what 
 use r_arm_group
 go rand
 ```
+To move to a predefined pose:
+```
+use both_arms_with_torso_group
+go torso_and_arms_right
+```
 An example of how to use the Python API from within a rospy ROS node is described here: [Move Group Interface/Python API](http://docs.ros.org/hydro/api/pr2_moveit_tutorials/html/planning/scripts/doc/move_group_python_interface_tutorial.html)
