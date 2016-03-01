@@ -10,7 +10,10 @@ Afterwards, start any of the available launch files, for instance
 ```
 roslaunch hector_nist_arena_worlds thailand_robot_championship_2012_default.launch
 ```
-
+There is a generic launch file that allows specifying the world to load on the command-line. All world files within the workspace can be used here. This includes those provided of the JVRC competition in the [world folder of the jvrc_task_models package](https://github.com/tu-darmstadt-ros-pkg/JVRC_task_models/tree/catkin). To start the jvcr_r5 world, the following can be used for instance:
+```
+roslaunch centaur_demo_gazebo_scenarios spawn_complete_with_world.launch world:=worlds/jvrc_r4.world
+```
 # Starting visualization
 
 A default rviz config is provided in the  [centaur_demo_ui](https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/tree/master/centaur_demo_ui) package. You can launch it using
