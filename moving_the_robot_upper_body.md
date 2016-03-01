@@ -15,4 +15,12 @@ After starting rviz as described in you can add the ```MotionPlanning``` plugin.
 
 # MoveIt! Commander
 
-M
+MoveIt! commander is a Python based interface to MoveIt! that provides a direct command line interpreter. It can be run using
+```
+rosrun moveit_commander moveit_commander_cmdline.py
+```
+The interpreter should show up. Type ```help``` to see a basic overview of what commands are available. It should be pretty straightforward to figure out how to use the system. For instance, for moving the right arm to a random configuration, these commands are sufficient:
+```
+use r_arm_group
+go rand
+```
