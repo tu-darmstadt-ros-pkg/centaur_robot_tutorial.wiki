@@ -29,7 +29,10 @@ To move to a predefined pose:
 use both_arms_with_torso_group
 go torso_and_arms_right
 ```
-An example of how to use the Python API from within a rospy ROS node is described here: [Move Group Interface/Python API](http://docs.ros.org/hydro/api/pr2_moveit_tutorials/html/planning/scripts/doc/move_group_python_interface_tutorial.html)
+An example of how to use the Python API from within a rospy ROS node is described here: [Move Group Interface/Python API](http://docs.ros.org/hydro/api/pr2_moveit_tutorials/html/planning/scripts/doc/move_group_python_interface_tutorial.html). The code from this tutorial has been modified and copied to the [centaur_demo_python_moveit](https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/blob/master/centaur_demo_python_moveit/) package (see [move_group_interface_tutorial.py](https://github.com/tu-darmstadt-ros-pkg/hector_centaur_demo/blob/master/centaur_demo_python_moveit/scripts/move_group_interface_tutorial.py)), making it available for modification and experimentation. After spawning the robot, run it via
+```
+rosrun centaur_demo_python_moveit move_group_interface_tutorial.py
+```
 
 # MoveIt! Setup Assistant
 
