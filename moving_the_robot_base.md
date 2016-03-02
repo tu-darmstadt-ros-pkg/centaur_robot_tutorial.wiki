@@ -6,7 +6,8 @@ The robot can be moved directly by publishing to the following topics:
 
 # Motion to goal poses
 
-Goal poses can be published to the ```/move_base/simple_goal``` topic. This can be easily done by providing a NavGoal, provided rviz has been started as described in [Starting Simulation](starting_simulation).
+Goal poses can be published to the ```/move_base/simple_goal``` topic. This can be easily done by providing a NavGoal from within rviz, provided rviz has been started as described in [Starting Simulation](starting_simulation).
+It should be noted the a (heavily) modified version of move_base (renamed to hector_move_base) in [hector_move_base_navigation](https://github.com/tu-darmstadt-ros-pkg/hector_move_base_navigation) is used. The ROS API differs from standard move_base.
 
 # Triggering autonomous exploration
 
