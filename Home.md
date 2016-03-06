@@ -1,10 +1,10 @@
 Welcome to the centaur_robot_tutorial wiki!
 
-# Starting simulation
+# Starting Simulation
 
 [Starting Simulation](starting_simulation)
 
-# Doing interesting things
+# Using Basic Capabilities
 
 [Direct Joint Control](direct_joint_control)
 
