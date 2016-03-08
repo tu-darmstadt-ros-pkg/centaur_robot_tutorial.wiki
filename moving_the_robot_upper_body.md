@@ -37,3 +37,7 @@ rosrun centaur_demo_python_moveit move_group_interface_tutorial.py
 # MoveIt! Setup Assistant
 
 The setup assistant can be used to review the MoveIt! config and for instance add additional pre-defined arm configurations. See [MoveIt! Setup Assistant Tutorial](http://docs.ros.org/hydro/api/moveit_setup_assistant/html/doc/tutorial.html)
+
+# Team ViGIR Move Group Additions
+
+Within the scope of the DRC, at [Team ViGIR]:http://www.teamvigir.org/ a extended move_group interface was developed that allows for a wider range of motion planning commands. This move_group plugin named ```move_group/MoveGroupManipulationAction``` is loaded in parallel to the standard ```move_group/MoveGroupMoveAction``` plugin in the [centaur move_group config](https://github.com/tu-darmstadt-ros-pkg/hector_centaur/blob/master/hector_centaur_moveit_config/launch/move_group.launch#L60).
